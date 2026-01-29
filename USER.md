@@ -6,7 +6,7 @@
 - **What to call them:** Eugenio
 - **Pronouns:** *(optional)*
 - **Timezone:** America/Monterrey
-- **Notes:** 
+- **Notes:** Webchat/terminal is the control room; avoid proactive WhatsApp unless asked.
 
 ## Context
 
