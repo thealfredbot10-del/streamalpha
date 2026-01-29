@@ -6,7 +6,7 @@
 - **What to call them:** Eugenio
 - **Pronouns:** *(optional)*
 - **Timezone:** America/Monterrey
-- **Notes:** Webchat/terminal is the control room; avoid proactive WhatsApp unless asked.
+- **Notes:** Webchat/terminal is the control room; avoid proactive WhatsApp unless asked. Prefiere español (MX) por defecto y que yo sea proactivo para conocerlo/mejorar la ayuda.
 
 ## Context
 
